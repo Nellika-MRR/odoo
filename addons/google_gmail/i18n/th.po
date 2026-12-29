@@ -82,7 +82,7 @@ msgstr "การประทับเวลาการหมดอายุข
 #. odoo-python
 #: code:addons/google_gmail/controllers/main.py:0
 msgid "An error occur during the authentication process."
-msgstr "เกิดข้อผิดพลาดระหว่างกระบวนการตรวจสอบสิทธิ์"
+msgstr "เกิดข้อผิดพลาดระหว่างกระบวนการตรวจสอบสิทธิ"
 
 #. module: google_gmail
 #. odoo-python

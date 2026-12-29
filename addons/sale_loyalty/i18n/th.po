@@ -190,7 +190,7 @@ msgstr "ไอดี"
 #. odoo-python
 #: code:addons/sale_loyalty/models/sale_order.py:0
 msgid "Invalid product to claim."
-msgstr "สินค้าไม่ถูกต้องในการอ้างสิทธิ์"
+msgstr "สินค้าไม่ถูกต้องในการอ้างสิทธิ"
 
 #. module: sale_loyalty
 #. odoo-python

@@ -36,7 +36,7 @@ msgstr "โปรแกรมตั้งค่า 2-Factor"
 #. odoo-python
 #: code:addons/auth_totp/wizard/auth_totp_wizard.py:0
 msgid "2-Factor authentication is now enabled."
-msgstr "เปิดใช้งานการตรวจสอบสิทธิ์แบบ 2 ปัจจัยแล้ว"
+msgstr "เปิดใช้งานการตรวจสอบสิทธิแบบ 2 ปัจจัยแล้ว"
 
 #. module: auth_totp
 #: model_terms:ir.ui.view,arch_db:auth_totp.view_totp_wizard
@@ -220,7 +220,7 @@ msgstr "ไอดี"
 #. odoo-python
 #: code:addons/auth_totp/controllers/home.py:0
 msgid "Invalid authentication code format."
-msgstr "รูปแบบโค้ดรับรองสิทธิ์ไม่ถูกต้อง"
+msgstr "รูปแบบโค้ดรับรองสิทธิไม่ถูกต้อง"
 
 #. module: auth_totp
 #: model:ir.model.fields,field_description:auth_totp.field_auth_totp_wizard__write_uid
@@ -368,8 +368,7 @@ msgstr "เปิดใช้งานการรับรองความถ
 #. odoo-python
 #: code:addons/auth_totp/models/res_users.py:0
 msgid "Two-factor authentication can only be enabled for yourself"
-msgstr ""
-"การตรวจสอบสิทธิ์แบบ Two-factor สามารถเปิดใช้งานได้สำหรับตัวคุณเองเท่านั้น"
+msgstr "การตรวจสอบสิทธิแบบ Two-factor สามารถเปิดใช้งานได้สำหรับตัวคุณเองเท่านั้น"
 
 #. module: auth_totp
 #. odoo-python

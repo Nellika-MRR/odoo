@@ -525,7 +525,7 @@ msgstr "การเข้าถึงผิดพลาด"
 #. odoo-javascript
 #: code:addons/web/static/src/webclient/actions/debug_items.js:0
 msgid "Access Rights"
-msgstr "สิทธิ์การเข้าใช้งาน"
+msgstr "สิทธิการเข้าใช้งาน"
 
 #. module: web
 #. odoo-javascript
@@ -4632,7 +4632,7 @@ msgstr "โลโก้ Odoo"
 #. odoo-javascript
 #: code:addons/web/static/src/core/barcode/barcode_video_scanner.js:0
 msgid "Odoo needs your authorization first."
-msgstr "Odoo ต้องการการอนุญาตจากคุณก่อน"
+msgstr "RapidOS ต้องการการอนุญาตจากคุณก่อน"
 
 #. module: web
 #. odoo-javascript
@@ -7341,13 +7341,13 @@ msgstr "คุณสามารถติดตั้งแอปได้จา
 #. odoo-javascript
 #: code:addons/web/static/src/views/fields/properties/property_definition.js:0
 msgid "You do not have access to the model \"%s\"."
-msgstr "คุณไม่มีสิทธิ์เข้าถึงโมเดล \"%s\""
+msgstr "คุณไม่มีสิทธิเข้าถึงโมเดล \"%s\""
 
 #. module: web
 #. odoo-python
 #: code:addons/web/models/models.py:0
 msgid "You don't have access to this record"
-msgstr "คุณไม่มีสิทธิ์เข้าถึงบันทึกนี้"
+msgstr "คุณไม่มีสิทธิเข้าถึงบันทึกนี้"
 
 #. module: web
 #. odoo-javascript
@@ -7360,13 +7360,13 @@ msgstr "คุณอาจไม่เชื่อ"
 #: code:addons/web/static/src/views/fields/properties/properties_field.js:0
 msgid ""
 "You need edit access on the parent document to update these property fields"
-msgstr "คุณต้องมีสิทธิ์แก้ไขในเอกสารหลักจึงจะอัปเดตช่องคุณสมบัติเหล่านี้ได้"
+msgstr "คุณต้องมีสิทธิแก้ไขในเอกสารหลักจึงจะอัปเดตช่องคุณสมบัติเหล่านี้ได้"
 
 #. module: web
 #. odoo-python
 #: code:addons/web/controllers/json.py:0
 msgid "You need export permissions to use the /json route"
-msgstr "คุณต้องมีสิทธิ์ส่งออกเพื่อใช้เส้นทาง /json"
+msgstr "คุณต้องมีสิทธิส่งออกเพื่อใช้เส้นทาง /json"
 
 #. module: web
 #. odoo-javascript

@@ -2769,9 +2769,7 @@ msgstr "ใช่ ฉันกำลังไป"
 msgid ""
 "You are not allowed to change the calendar default privacy of another user "
 "due to privacy constraints."
-msgstr ""
-"คุณไม่มีสิทธิ์เปลี่ยนการตั้งค่าความเป็นส่วนตัวเริ่มต้นของปฏิทินของผู้ใช้รายอื่นเนื่องจากข้อจำกัดด้านความเป็"
-"นส่วนตัว"
+msgstr "คุณไม่มีสิทธิเปลี่ยนการตั้งค่าความเป็นส่วนตัวเริ่มต้นของปฏิทินของผู้ใช้รายอื่นเนื่องจากข้อจำกัดด้านความเป็นส่วนตัว"
 
 #. module: calendar
 #. odoo-python

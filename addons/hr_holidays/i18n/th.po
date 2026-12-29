@@ -69,7 +69,7 @@ msgstr "%(allocation_name)s (จาก %(date_from)s ถึง ไม่จำ�
 #. odoo-python
 #: code:addons/hr_holidays/models/hr_leave.py:0
 msgid "%(employee)s on Time Off : %(duration)s"
-msgstr "%(employee)s บนระบบการลา : %(duration)s"
+msgstr "%(employee)s ลา : %(duration)s"
 
 #. module: hr_holidays
 #. odoo-python
@@ -144,7 +144,7 @@ msgstr "%(name)s: %(duration)s"
 #. odoo-python
 #: code:addons/hr_holidays/models/hr_leave.py:0
 msgid "%(person)s on %(leave_type)s: %(duration)s (%(start)s)"
-msgstr "%(person)s เมื่อ %(leave_type)s: %(duration)s (%(start)s)"
+msgstr "%(person)s - ลา %(leave_type)s: %(duration)s (%(start)s)"
 
 #. module: hr_holidays
 #. odoo-python
@@ -1595,7 +1595,7 @@ msgstr ""
 #: code:addons/hr_holidays/models/resource.py:0
 msgid ""
 "Due to a change in global time offs, you have been granted %s day(s) back."
-msgstr "เนื่องจากมีการเปลี่ยนแปลงในระบบการลาทั่วโลก คุณได้รับสิทธิ์ย้อนหลังไปแล้ว %s วัน"
+msgstr "เนื่องจากมีการเปลี่ยนแปลงในระบบการลาทั่วโลก คุณได้รับสิทธิย้อนหลังไปแล้ว %s วัน"
 
 #. module: hr_holidays
 #: model:ir.model.fields,field_description:hr_holidays.field_hr_leave_report_calendar__duration
@@ -2202,7 +2202,7 @@ msgstr "ซ้าย"
 #. odoo-javascript
 #: code:addons/hr_holidays/static/src/views/calendar/filter_panel/calendar_filter_panel.xml:0
 msgid "Legend"
-msgstr "Legend"
+msgstr "คำอธิบายสัญลักษณ์"
 
 #. module: hr_holidays
 #. odoo-javascript
@@ -3859,7 +3859,7 @@ msgstr "การลาของผู้คนที่คุณเป็นผ
 #: code:addons/hr_holidays/models/hr_leave.py:0
 msgid ""
 "Time off request must be confirmed (\"To Approve\") in order to approve it."
-msgstr "คำขอลาหยุดต้องได้รับการยืนยัน (\"เพื่ออนุมัติ\") เพื่อที่จะอนุมัติ"
+msgstr "คำขอลาหยุดต้องได้รับการยืนยัน (\"เพื่ออนุมัติ\") เพื่อรออนุมัติ"
 
 #. module: hr_holidays
 #. odoo-python
@@ -3907,7 +3907,7 @@ msgstr "ถึง"
 #: model:ir.model.fields.selection,name:hr_holidays.selection__hr_leave_report_calendar__state__confirm
 #: model_terms:ir.ui.view,arch_db:hr_holidays.view_hr_holidays_filter_report
 msgid "To Approve"
-msgstr "ที่จะอนุมัติ"
+msgstr "รออนุมัติ"
 
 #. module: hr_holidays
 #: model_terms:ir.ui.view,arch_db:hr_holidays.view_hr_leave_allocation_filter
@@ -4096,7 +4096,7 @@ msgstr "ตรวจสอบ"
 #. odoo-javascript
 #: code:addons/hr_holidays/static/src/views/calendar/filter_panel/calendar_filter_panel.xml:0
 msgid "Validated"
-msgstr "ตรวจสอบแล้ว"
+msgstr "อนุมัติแล้ว"
 
 #. module: hr_holidays
 #: model:ir.model.fields,field_description:hr_holidays.field_hr_leave__validation_type
@@ -4386,7 +4386,7 @@ msgstr ""
 #: code:addons/hr_holidays/models/hr_leave.py:0
 msgid ""
 "You don't have the rights to apply second approval on a time off request"
-msgstr "คุณไม่มีสิทธิ์ขอการอนุมัติครั้งที่สองในการขอหยุดงาน"
+msgstr "คุณไม่มีสิทธิขอการอนุมัติครั้งที่สองในการขอหยุดงาน"
 
 #. module: hr_holidays
 #. odoo-python
@@ -4427,7 +4427,7 @@ msgstr "คุณต้องให้อัตราที่มากกว่
 #: code:addons/hr_holidays/models/hr_leave.py:0
 msgid ""
 "You must have manager rights to modify/validate a time off that already begun"
-msgstr "คุณต้องมีสิทธิ์ของผู้จัดการในการแก้ไข/ตรวจสอบการลาที่เริ่มต้นไปแล้ว"
+msgstr "คุณต้องมีสิทธิของผู้จัดการในการแก้ไข/ตรวจสอบการลาที่เริ่มต้นไปแล้ว"
 
 #. module: hr_holidays
 #. odoo-python

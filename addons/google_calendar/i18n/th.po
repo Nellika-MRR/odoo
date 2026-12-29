@@ -381,8 +381,7 @@ msgstr ""
 msgid ""
 "The following event can only be updated by the organizer according to the "
 "event permissions set on Google Calendar."
-msgstr ""
-"กิจกรรมต่อไปนี้สามารถอัปเดตได้โดยผู้จัดงานเท่านั้นตามสิทธิ์ของกิจกรรมที่ตั้งไว้ใน Google Calendar"
+msgstr "กิจกรรมต่อไปนี้สามารถอัปเดตได้โดยผู้จัดงานเท่านั้นตามสิทธิของกิจกรรมที่ตั้งไว้ใน Google Calendar"
 
 #. module: google_calendar
 #. odoo-python

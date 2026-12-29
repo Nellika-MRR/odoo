@@ -3190,7 +3190,7 @@ msgstr "คุณไม่สามารถเผยแพร่ผู้ให
 #. odoo-python
 #: code:addons/payment/controllers/portal.py:0
 msgid "You do not have access to this payment token."
-msgstr "คุณไม่มีสิทธิ์เข้าถึงโทเค็นการชำระเงินนี้"
+msgstr "คุณไม่มีสิทธิเข้าถึงโทเค็นการชำระเงินนี้"
 
 #. module: payment
 #: model_terms:ir.ui.view,arch_db:payment.payment_status

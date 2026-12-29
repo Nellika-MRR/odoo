@@ -1127,7 +1127,7 @@ msgstr "สิ่งที่แนบมา %s ไม่สามารถล�
 #: code:addons/portal/controllers/portal.py:0
 msgid ""
 "The attachment does not exist or you do not have the rights to access it."
-msgstr "ไม่มีเอกสารแนบหรือคุณไม่มีสิทธิ์ในการเข้าถึง"
+msgstr "ไม่มีเอกสารแนบหรือคุณไม่มีสิทธิในการเข้าถึง"
 
 #. module: portal
 #. odoo-python
@@ -1378,7 +1378,7 @@ msgstr "คุณควรกรอก \""
 #. odoo-python
 #: code:addons/portal/wizard/portal_wizard.py:0
 msgid "You should first grant the portal access to the partner \"%s\"."
-msgstr "คุณควรให้สิทธิ์การเข้าถึงพอร์ทัลกับพาร์ทเนอร์ \"%s\" ก่อน"
+msgstr "คุณควรให้สิทธิการเข้าถึงพอร์ทัลกับพาร์ทเนอร์ \"%s\" ก่อน"
 
 #. module: portal
 #: model:mail.template,subject:portal.mail_template_data_portal_welcome

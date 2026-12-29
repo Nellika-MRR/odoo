@@ -1331,7 +1331,7 @@ msgstr "แสดงชื่อ"
 #. odoo-python
 #: code:addons/crm/models/digest.py:0
 msgid "Do not have access, skip this data for user's digest email"
-msgstr "ไม่มีสิทธิ์เข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
+msgstr "ไม่มีสิทธิเข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
 
 #. module: crm
 #: model:ir.model.fields.selection,name:crm.selection__crm_lead2opportunity_partner__action__nothing
@@ -4054,7 +4054,7 @@ msgstr "คุณสามารถทำให้โอกาสในการ
 #. odoo-python
 #: code:addons/crm/models/crm_lead.py:0
 msgid "You don't have the access needed to run this cron."
-msgstr "คุณไม่มีสิทธิ์เข้าถึงที่จำเป็นในการเรียกใช้ cron นี้"
+msgstr "คุณไม่มีสิทธิเข้าถึงที่จำเป็นในการเรียกใช้ cron นี้"
 
 #. module: crm
 #. odoo-python

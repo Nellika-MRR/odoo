@@ -2773,7 +2773,7 @@ msgstr "แสดงราคาผลิตภัณฑ์ของคุณผ
 #. odoo-python
 #: code:addons/point_of_sale/models/digest.py:0
 msgid "Do not have access, skip this data for user's digest email"
-msgstr "ไม่มีสิทธิ์เข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
+msgstr "ไม่มีสิทธิเข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
 
 #. module: point_of_sale
 #. odoo-javascript
@@ -3723,7 +3723,7 @@ msgstr "คุณสามารถพิมพ์ทิกเก็ตของ
 msgid ""
 "It seems like you don't have enough rights to create point of sale "
 "configurations."
-msgstr "ดูเหมือนว่าคุณไม่มีสิทธิ์เพียงพอในการสร้างการกำหนดค่ระบบขายหน้าร้าน"
+msgstr "ดูเหมือนว่าคุณไม่มีสิทธิเพียงพอในการสร้างการกำหนดค่ระบบขายหน้าร้าน"
 
 #. module: point_of_sale
 #: model:product.template,name:point_of_sale.jean_jacket_product_template
@@ -9085,7 +9085,7 @@ msgstr "คุณไม่สามารถใช้สมุดรายวั
 msgid ""
 "You do not have permission to open a POS session. Please try opening a "
 "session with a different user"
-msgstr "คุณไม่มีสิทธิ์ในการเปิดเซสชัน POS โปรดลองเปิดเซสชันกับผู้ใช้รายอื่น"
+msgstr "คุณไม่มีสิทธิในการเปิดเซสชัน POS โปรดลองเปิดเซสชันกับผู้ใช้รายอื่น"
 
 #. module: point_of_sale
 #. odoo-python
@@ -9093,7 +9093,7 @@ msgstr "คุณไม่มีสิทธิ์ในการเปิดเ
 msgid ""
 "You don't have the access rights to get the point of sale closing control "
 "data."
-msgstr "คุณไม่มีสิทธิ์เข้าถึงข้อมูลการควบคุมการปิดระบบการขายหน้าร้านได้"
+msgstr "คุณไม่มีสิทธิเข้าถึงข้อมูลการควบคุมการปิดระบบการขายหน้าร้านได้"
 
 #. module: point_of_sale
 #. odoo-python

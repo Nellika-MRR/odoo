@@ -258,7 +258,7 @@ msgstr "บริษัททั้งหมด"
 #. odoo-python
 #: code:addons/purchase_requisition/models/purchase.py:0
 msgid "Compare Order Lines"
-msgstr "เปรียบเทียบรายการคำสั่งซื้อ"
+msgstr "เปรียบเทียบรายการใบสั่งซื้อ"
 
 #. module: purchase_requisition
 #: model_terms:ir.ui.view,arch_db:purchase_requisition.purchase_order_form_inherit
@@ -1113,13 +1113,13 @@ msgstr ""
 #. odoo-python
 #: code:addons/purchase_requisition/models/purchase_requisition.py:0
 msgid "You cannot confirm a blanket order with lines missing a price."
-msgstr "คุณไม่สามารถยืนยันคำสั่งซื้อแบบครอบคลุมได้โดยมีบรรทัดที่ไม่มีราคาได้"
+msgstr "คุณไม่สามารถยืนยันใบสั่งซื้อแบบครอบคลุมได้โดยมีบรรทัดที่ไม่มีราคาได้"
 
 #. module: purchase_requisition
 #. odoo-python
 #: code:addons/purchase_requisition/models/purchase_requisition.py:0
 msgid "You cannot confirm a blanket order with lines missing a quantity."
-msgstr "คุณไม่สามารถยืนยันคำสั่งซื้อแบบครอบคลุมโดยมีรายการที่ไม่มีปริมาณได้"
+msgstr "คุณไม่สามารถยืนยันใบสั่งซื้อแบบครอบคลุมโดยมีรายการที่ไม่มีปริมาณได้"
 
 #. module: purchase_requisition
 #. odoo-python
@@ -1136,8 +1136,7 @@ msgstr ""
 msgid ""
 "You cannot have a negative or unit price of 0 for an already confirmed "
 "blanket order."
-msgstr ""
-"คุณไม่สามารถมีราคาติดลบหรือราคาต่อหน่วยเป็น 0 สำหรับคำสั่งซื้อแบบครอบคลุมที่ยืนยันแล้ว"
+msgstr "คุณไม่สามารถมีราคาติดลบหรือราคาต่อหน่วยเป็น 0 สำหรับใบสั่งซื้อแบบครอบคลุมที่ยืนยันแล้ว"
 
 #. module: purchase_requisition
 #: model_terms:ir.ui.view,arch_db:purchase_requisition.view_purchase_requisition_form

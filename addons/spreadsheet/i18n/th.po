@@ -392,7 +392,7 @@ msgstr "ธงที่ระบุว่าจะคำนวณการสก
 msgid ""
 "A flag specifying whether to return additional regression statistics or only "
 "the linear coefficients and the y-intercept"
-msgstr "ธงที่ระบุว่าจะส่งกลับสถิติการถดถอยเพิ่มเติมหรือเฉพาะค่าสัมประสิทธิ์เชิงเส้นและค่าตัดแกน y"
+msgstr "ธงที่ระบุว่าจะส่งกลับสถิติการถดถอยเพิ่มเติมหรือเฉพาะค่าสัมประสิทธิเชิงเส้นและค่าตัดแกน y"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -1930,26 +1930,26 @@ msgstr ""
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Compute the Matthews correlation coefficient of a dataset."
-msgstr "คำนวณค่าสัมประสิทธิ์สหสัมพันธ์ของแมทธิวส์ของชุดข้อมูล"
+msgstr "คำนวณค่าสัมประสิทธิสหสัมพันธ์ของแมทธิวส์ของชุดข้อมูล"
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid ""
 "Compute the Pearson product-moment correlation coefficient of a dataset."
-msgstr "คำนวณค่าสัมประสิทธิ์สหสัมพันธ์ช่วงเวลาผลิตภัณฑ์แบบเพียร์สันของชุดข้อมูล"
+msgstr "คำนวณค่าสัมประสิทธิสหสัมพันธ์ช่วงเวลาผลิตภัณฑ์แบบเพียร์สันของชุดข้อมูล"
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Compute the Spearman rank correlation coefficient of a dataset."
-msgstr "คำนวณค่าสัมประสิทธิ์สหสัมพันธ์อันดับแบบสเปียร์แมนของชุดข้อมูล"
+msgstr "คำนวณค่าสัมประสิทธิสหสัมพันธ์อันดับแบบสเปียร์แมนของชุดข้อมูล"
 
 #. module: spreadsheet
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/o_spreadsheet/o_spreadsheet.js:0
 msgid "Compute the coefficients of polynomial regression of the dataset."
-msgstr "คำนวณค่าสัมประสิทธิ์การถดถอยพหุนามของชุดข้อมูล"
+msgstr "คำนวณค่าสัมประสิทธิการถดถอยพหุนามของชุดข้อมูล"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -1969,7 +1969,7 @@ msgstr "คำนวณความชันของการถดถอยเ
 msgid ""
 "Compute the square of r, the Pearson product-moment correlation coefficient "
 "of a dataset."
-msgstr "คำนวณกำลังสองของ r ซึ่งเป็นค่าสัมประสิทธิ์สหสัมพันธ์แบบเพียร์สันของชุดข้อมูล"
+msgstr "คำนวณกำลังสองของ r ซึ่งเป็นค่าสัมประสิทธิสหสัมพันธ์แบบเพียร์สันของชุดข้อมูล"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -4846,7 +4846,7 @@ msgstr "วิธีที่เข้ามา"
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/ir_ui_menu/index.js:0
 msgid "Menu %s not found. You may not have the required access rights."
-msgstr "ไม่พบเมนู %s คุณอาจไม่มีสิทธิ์การเข้าถึงที่จำเป็น"
+msgstr "ไม่พบเมนู %s คุณอาจไม่มีสิทธิการเข้าถึงที่จำเป็น"
 
 #. module: spreadsheet
 #. odoo-javascript
@@ -7744,7 +7744,7 @@ msgstr "ปัจจัยที่ทำให้ค่าเสื่อมร
 #. odoo-javascript
 #: code:addons/spreadsheet/static/src/list/list_data_source.js:0
 msgid "The field %s does not exist or you do not have access to that field"
-msgstr "ไม่มีฟิลด์ %s หรือคุณไม่มีสิทธิ์เข้าถึงฟิลด์นั้น"
+msgstr "ไม่มีฟิลด์ %s หรือคุณไม่มีสิทธิเข้าถึงฟิลด์นั้น"
 
 #. module: spreadsheet
 #. odoo-javascript

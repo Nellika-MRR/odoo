@@ -548,10 +548,7 @@ msgid ""
 "\n"
 "This seems to be a multi-company issue, but you do not have access to the "
 "proper company to access the record anyhow."
-msgstr ""
-"\n"
-"\n"
-"ดูเหมือนว่านี่จะเป็นปัญหาของหลายบริษัท แต่คุณไม่มีสิทธิ์เข้าถึงบริษัทที่เหมาะสมเพื่อเข้าถึงบันทึกแต่อย่างใด"
+msgstr "\\n\\nดูเหมือนว่านี่จะเป็นปัญหาของหลายบริษัท แต่คุณไม่มีสิทธิเข้าถึงบริษัทที่เหมาะสมเพื่อเข้าถึงบันทึกแต่อย่างใด"
 
 #. module: base
 #. odoo-python
@@ -16019,13 +16016,13 @@ msgstr "เมนูเข้าถึง"
 #: model_terms:ir.ui.view,arch_db:base.view_users_simple_form
 #: model_terms:ir.ui.view,arch_db:base.view_view_form
 msgid "Access Rights"
-msgstr "สิทธิ์การเข้าใช้งาน"
+msgstr "สิทธิการเข้าใช้งาน"
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid "Access Rights Inconsistency"
-msgstr "ความไม่สอดคล้องของสิทธิ์การเข้าถึง"
+msgstr "ความไม่สอดคล้องของสิทธิการเข้าถึง"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.user_groups_view
@@ -22503,9 +22500,7 @@ msgid ""
 "Connect to your server through your usual username and password. \n"
 "This is the most basic SMTP authentication process and may not be accepted "
 "by all providers. \n"
-msgstr ""
-"เชื่อมต่อกับเซิร์ฟเวอร์ของคุณผ่านชื่อผู้ใช้และรหัสผ่านปกติของคุณ\n"
-"นี่เป็นกระบวนการตรวจสอบสิทธิ์ SMTP ขั้นพื้นฐานที่สุด และผู้ให้บริการบางรายอาจไม่ยอมรับ\n"
+msgstr "เชื่อมต่อกับเซิร์ฟเวอร์ของคุณผ่านชื่อผู้ใช้และรหัสผ่านปกติของคุณ\\nนี่เป็นกระบวนการตรวจสอบสิทธิ SMTP ขั้นพื้นฐานที่สุด และผู้ให้บริการบางรายอาจไม่ยอมรับ\\n"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.ir_mail_server_form
@@ -34399,7 +34394,7 @@ msgstr "ไม่ถูกติดตั้ง"
 #. odoo-python
 #: code:addons/base/models/ir_model.py:0
 msgid "Not enough access rights on the external ID \"%(module)s.%(xml_id)s\""
-msgstr "สิทธิ์การเข้าถึงไม่เพียงพอบน ID ภายนอก \"%(module)s.%(xml_id)s\""
+msgstr "สิทธิการเข้าถึงไม่เพียงพอบน ID ภายนอก \"%(module)s.%(xml_id)s\""
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_res_partner__comment
@@ -36472,14 +36467,13 @@ msgstr ""
 msgid ""
 "Odoo is unable to merge the generated PDFs because of %(num_errors)s "
 "corrupted file(s)"
-msgstr ""
-"Odoo ไม่สามารถผสานรวม PDF ที่สร้างขึ้นได้ เนื่องจากไฟล์เสียหาย %(num_errors)s "
+msgstr "RapidOS ไม่สามารถผสานรวม PDF ที่สร้างขึ้นได้ เนื่องจากไฟล์เสียหาย %(num_errors)s ไฟล์"
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_actions_report.py:0
 msgid "Odoo is unable to merge the generated PDFs."
-msgstr "Odoo ไม่สามารถรวม PDF ที่สร้างขึ้นได้"
+msgstr "RapidOS ไม่สามารถรวม PDF ที่สร้างขึ้นได้"
 
 #. module: base
 #: model:ir.model.fields,help:base.field_ir_sequence__padding
@@ -36677,7 +36671,7 @@ msgstr "สามารถกำหนดค่าได้เพียงค่
 #. odoo-python
 #: code:addons/base/models/ir_ui_view.py:0
 msgid "Only super user has access"
-msgstr "มีเพียงผู้ใช้ระดับสูงเท่านั้นที่มีสิทธิ์เข้าถึง"
+msgstr "มีเพียงผู้ใช้ระดับสูงเท่านั้นที่มีสิทธิเข้าถึง"
 
 #. module: base
 #. odoo-python
@@ -44306,10 +44300,7 @@ msgid ""
 "restricted for security reasons. It is possible that someone with higher "
 "privileges previously modified it, and you are therefore not able to modify "
 "it yourself while preserving the content."
-msgstr ""
-"ค่าฟิลด์ที่คุณบันทึก (%(model)s %(field)s) มีเนื้อหาที่ถูกจำกัดด้วยเหตุผลด้านความปลอดภัย เป็นไปได้"
-"ว่าบุคคลที่มีสิทธิ์สูงกว่าได้แก้ไขเนื้อหาดังกล่าวไว้ก่อนหน้านี้ ดังนั้นคุณจึงไม่สามารถแก้ไขได้ด้วยตัวเองในขณ"
-"ะที่ยังเก็บเนื้อหาไว้"
+msgstr "ค่าฟิลด์ที่คุณบันทึก (%(model)s %(field)s) มีเนื้อหาที่ถูกจำกัดด้วยเหตุผลด้านความปลอดภัย เป็นไปได้ว่าบุคคลที่มีสิทธิสูงกว่าได้แก้ไขเนื้อหาดังกล่าวไว้ก่อนหน้านี้ ดังนั้นคุณจึงไม่สามารถแก้ไขได้ด้วยตัวเองในขณะที่ยังเก็บเนื้อหาไว้"
 
 #. module: base
 #: model:ir.model.fields,help:base.field_ir_cron__first_failure_date
@@ -45550,12 +45541,7 @@ msgid ""
 "have access to the field, typically via group implications. Alternatively, "
 "you could adjust the “%(groups)s” or “%(invisible)s” attributes for these "
 "fields, to make sure they are always available together."
-msgstr ""
-"มุมมองนี้อาจใช้ไม่ได้กับผู้ใช้ทั้งหมด ผู้ใช้บางคนอาจมีกลุ่มผสมที่แสดงองค์ประกอบ %(elements)s แต่ขึ้นอ"
-"ยู่กับฟิลด์ %(field)s ที่ไม่สามารถเข้าถึงได้ คุณอาจแก้ไขปัญหานี้โดยแก้ไขกลุ่มผู้ใช้เพื่อให้แน่ใจว่าผู้ใช้ทั้ง"
-"หมดที่มีสิทธิ์เข้าถึงองค์ประกอบเหล่านั้นจะมีสิทธิ์เข้าถึงฟิลด์ด้วย โดยทั่วไปผ่านผลกระทบของกลุ่ม อีกวิธีหนึ่ง"
-"คือ คุณสามารถปรับแอตทริบิวต์ “%(groups)s” หรือ “%(invisible)s” สำหรับฟิลด์เหล่านี้ เพื่อให้แน่"
-"ใจว่าฟิลด์เหล่านี้จะพร้อมใช้งานร่วมกันเสมอ"
+msgstr "มุมมองนี้อาจใช้ไม่ได้กับผู้ใช้ทั้งหมด ผู้ใช้บางคนอาจมีกลุ่มผสมที่แสดงองค์ประกอบ %(elements)s แต่ขึ้นอยู่กับฟิลด์ %(field)s ที่ไม่สามารถเข้าถึงได้ คุณอาจแก้ไขปัญหานี้โดยแก้ไขกลุ่มผู้ใช้เพื่อให้แน่ใจว่าผู้ใช้ทั้งหมดที่มีสิทธิเข้าถึงองค์ประกอบเหล่านั้นจะมีสิทธิเข้าถึงฟิลด์ด้วย โดยทั่วไปผ่านผลกระทบของกลุ่ม อีกวิธีหนึ่งคือ คุณสามารถปรับแอตทริบิวต์ “%(groups)s” หรือ “%(invisible)s” สำหรับฟิลด์เหล่านี้ เพื่อให้แน่ใจว่าฟิลด์เหล่านี้จะพร้อมใช้งานร่วมกันเสมอ"
 
 #. module: base
 #. odoo-python
@@ -46295,10 +46281,7 @@ msgid ""
 "Uh-oh! Looks like you have stumbled upon some top-secret records.\n"
 "\n"
 "Sorry, %(user)s doesn't have '%(operation)s' access to:"
-msgstr ""
-"อุ๊ย! ดูเหมือนว่าคุณจะบังเอิญไปเจอเอกสารลับ\n"
-"\n"
-"ขออภัย %(user)s ไม่มีสิทธิ์เข้าถึง '%(operation)s' สำหรับ:"
+msgstr "อุ๊ย! ดูเหมือนว่าคุณจะบังเอิญไปเจอเอกสารลับ\\n\\nขออภัย %(user)s ไม่มีสิทธิเข้าถึง '%(operation)s' สำหรับ:"
 
 #. module: base
 #: model:res.country,name:base.ua
@@ -48509,24 +48492,20 @@ msgid ""
 "administrator.\n"
 "\n"
 "Operation: %(operation)s"
-msgstr ""
-"คุณมีสิทธิ์ไม่เพียงพอที่จะเข้าถึงฟิลด์ \"%(fields)s\" บน %(document_kind)s (%"
-"(document_model)s) โปรดติดต่อผู้ดูแลระบบของคุณ\n"
-"\n"
-"การดำเนินการ: %(operation)s"
+msgstr "คุณมีสิทธิไม่เพียงพอที่จะเข้าถึงฟิลด์ \"%(fields)s\" บน %(document_kind)s (%(document_model)s) โปรดติดต่อผู้ดูแลระบบของคุณ\\n\\nการดำเนินการ: %(operation)s"
 
 #. module: base
 #. odoo-python
 #: code:addons/base/models/ir_actions.py:0
 msgid "You don't have enough access rights to run this action."
-msgstr "คุณไม่มีสิทธิ์เข้าถึงเพียงพอที่จะดำเนินการนี้"
+msgstr "คุณไม่มีสิทธิเข้าถึงเพียงพอที่จะดำเนินการนี้"
 
 #. module: base
 #. odoo-python
 #: code:addons/models.py:0
 msgid ""
 "You don't have the rights to export data. Please contact an Administrator."
-msgstr "คุณไม่มีสิทธิ์ในการส่งออกข้อมูล โปรดติดต่อผู้ดูแลระบบ"
+msgstr "คุณไม่มีสิทธิในการส่งออกข้อมูล โปรดติดต่อผู้ดูแลระบบ"
 
 #. module: base
 #. odoo-python

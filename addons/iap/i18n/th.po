@@ -52,7 +52,7 @@ msgstr "โทเค็นบัญชีคือคีย์การตรว
 msgid ""
 "An error occurred while reaching %s. Please contact Odoo support if this "
 "error persists."
-msgstr "เกิดข้อผิดพลาดขณะเข้าถึง %s โปรดติดต่อฝ่ายสนับสนุน Odoo หากข้อผิดพลาดนี้ยังคงมีอยู่"
+msgstr "เกิดข้อผิดพลาดขณะเข้าถึง %s โปรดติดต่อฝ่ายสนับสนุน RapidOS หากข้อผิดพลาดนี้ยังคงมีอยู่"
 
 #. module: iap
 #: model:ir.model.fields,field_description:iap.field_iap_account__balance

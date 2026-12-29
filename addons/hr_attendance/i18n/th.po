@@ -1669,7 +1669,7 @@ msgstr "บันทึกการลงงานของคุณจะแส
 #. odoo-python
 #: code:addons/hr_attendance/models/hr_attendance.py:0
 msgid "You don't have the rights to execute that action."
-msgstr "คุณไม่มีสิทธิ์ที่จะดำเนินการดังกล่าว"
+msgstr "คุณไม่มีสิทธิที่จะดำเนินการดังกล่าว"
 
 #. module: hr_attendance
 #. odoo-javascript

@@ -130,7 +130,7 @@ msgstr "%(product_name)s (ใหม่) %(number_of_boms)s"
 #. odoo-python
 #: code:addons/mrp/models/mrp_unbuild.py:0
 msgid "%(qty)s %(measure)s unbuilt in %(order)s"
-msgstr "%(qty)s %(measure)s ถูกรื้อแล้วใน %(order)s"
+msgstr "%(qty)s %(measure)s ถอดแยกแล้วใน %(order)s"
 
 #. module: mrp
 #. odoo-python
@@ -1007,13 +1007,13 @@ msgstr "รายการยืนยันคำสั่งซื้อล่
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "Backorder MO"
-msgstr "คำสั่งซื้อล่วงหน้า MO"
+msgstr "ใบสั่งผลิตคงค้าง MO"
 
 #. module: mrp
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "Backorder MO's"
-msgstr "คำสั่งซื้อล่วงหน้าของ MO"
+msgstr "ใบสั่งผลิตคงค้างของ MO"
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production__backorder_sequence
@@ -2327,7 +2327,7 @@ msgstr "การบริโภคที่ยืดหยุ่น"
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/mo_overview_line/mrp_mo_overview_line.js:0
 msgid "Fold"
-msgstr "พับ"
+msgstr "ย่อ"
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_bom__message_follower_ids
@@ -2403,21 +2403,21 @@ msgstr "ปัญหาที่คาดการณ์"
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_table/mrp_bom_overview_table.xml:0
 msgid "Free to Use"
-msgstr "ใช้งานได้ฟรี"
+msgstr "พร้อมใช้ (ไม่ติดจอง)"
 
 #. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/bom_overview_table/mrp_bom_overview_table.xml:0
 #: model_terms:ir.ui.view,arch_db:mrp.report_mrp_bom
 msgid "Free to Use / On Hand"
-msgstr "ใช้งานฟรี / พร้อมใช้งาน"
+msgstr "พร้อมใช้ (ไม่ติดจอง) / คงเหลือ"
 
 #. module: mrp
 #. odoo-javascript
 #: code:addons/mrp/static/src/components/mo_overview/mrp_mo_overview.xml:0
 #: model_terms:ir.ui.view,arch_db:mrp.mo_overview_content
 msgid "Free to use / On Hand"
-msgstr "ใช้งานฟรี / พร้อมใช้งาน"
+msgstr "พร้อมใช้ (ไม่ติดจอง) / คงเหลือ"
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.mrp_production_form_view
@@ -2712,7 +2712,7 @@ msgstr "การโอนที่ได้รับผลกระทบ:"
 #. odoo-python
 #: code:addons/mrp/models/mrp_bom.py:0
 msgid "Import Template for Bills of Materials"
-msgstr "นำเข้าเทมเพลตบิลวัสดุ"
+msgstr "นำเข้าเทมเพลตสูตรการผลิต"
 
 #. module: mrp
 #. odoo-python
@@ -6011,7 +6011,7 @@ msgstr "คำสั่งรื้อ"
 #. odoo-python
 #: code:addons/mrp/models/mrp_production.py:0
 msgid "Unbuild: %s"
-msgstr "รื้อ: %s"
+msgstr "ถอดแยก: %s"
 
 #. module: mrp
 #: model:ir.model.fields,field_description:mrp.field_mrp_production__unbuild_ids
@@ -6028,7 +6028,7 @@ msgstr "ถูกรื้อแล้ว"
 #: code:addons/mrp/static/src/components/mo_overview/mrp_mo_overview.xml:0
 #: code:addons/mrp/static/src/components/mo_overview_line/mrp_mo_overview_line.js:0
 msgid "Unfold"
-msgstr "กางออก"
+msgstr "ขยาย"
 
 #. module: mrp
 #: model_terms:ir.ui.view,arch_db:mrp.report_mrp_workorder
@@ -6656,8 +6656,7 @@ msgstr ""
 msgid ""
 "You can not create a kit-type bill of materials for products that have at "
 "least one reordering rule."
-msgstr ""
-"คุณไม่สามารถสร้างบิลวัสดุประเภทชุดอุปกรณ์สำหรับสินค้าที่มีกฎการเติมสต็อกอย่างน้อยหนึ่งกฎ"
+msgstr "คุณไม่สามารถสร้างสูตรการผลิตประเภทชุดอุปกรณ์สำหรับสินค้าที่มีกฎการเติมสต็อกอย่างน้อยหนึ่งกฎ"
 
 #. module: mrp
 #. odoo-python
@@ -6715,7 +6714,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/mrp/models/mrp_bom.py:0
 msgid "You cannot create a new Bill of Material from here."
-msgstr "คุณไม่สามารถสร้างบิลวัสดุใหม่จากที่นี่"
+msgstr "คุณไม่สามารถสร้างสูตรการผลิตใหม่จากที่นี่"
 
 #. module: mrp
 #. odoo-python
@@ -6734,7 +6733,7 @@ msgstr "คุณไม่สามารถลบคำสั่งผลิต
 #. odoo-python
 #: code:addons/mrp/models/mrp_unbuild.py:0
 msgid "You cannot delete an unbuild order if the state is 'Done'."
-msgstr "คุณไม่สามารถลบคำสั่งรื้อได้หากสถานะเป็น 'เสร็จสิ้น'"
+msgstr "คุณไม่สามารถลบใบสั่งถอดแยกได้หากสถานะเป็น 'เสร็จสิ้น'"
 
 #. module: mrp
 #. odoo-python
@@ -6770,7 +6769,7 @@ msgstr "คุณไม่สามารถเริ่มใบสั่งง
 #. odoo-python
 #: code:addons/mrp/models/mrp_unbuild.py:0
 msgid "You cannot unbuild a undone manufacturing order."
-msgstr "คุณไม่สามารถรื้อใบสั่งผลิตที่ยังไม่เสร็จได้"
+msgstr "คุณไม่สามารถถอดแยกใบสั่งผลิตที่ยังไม่เสร็จได้"
 
 #. module: mrp
 #. odoo-python
