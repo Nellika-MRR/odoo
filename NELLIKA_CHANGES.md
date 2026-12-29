@@ -1,0 +1,16 @@
+# Changes by Nellika
+
+This is Odoo 18.0 Community Edition (https://github.com/odoo/odoo, branch
+`18.0`) with the changes below. It is the Odoo source code that RapidOS is
+built from. Odoo is copyright Odoo S.A. and licensed under the LGPL v3; see
+`LICENSE` and `COPYRIGHT`. The changes are under the same licence.
+
+Based on odoo/odoo commit `5c4488a4e44e20d17d1ee76d1b42066ac12c8a24`
+(11 November 2026). The git history shows every change in full.
+
+| Date | Changed | What |
+|---|---|---|
+| 2026-12-11 | `odoo/addons/base/models/ir_module.py` | `NCL-1.0` (Nellika Commercial License) added to the licences a module can declare |
+| 2026-12-29 | `addons/mail/__manifest__.py`, `addons/l10n_tw_edi_ecpay/__manifest__.py` | Layout of the description corrected, so that it renders without errors |
+| 2026-12-29 | `i18n/th.po` in 43 modules | Thai wording of 163 terms |
+| 2026-12-29 | `addons/iot_base` | Added: the Odoo 19 Community module (Odoo S.A., LGPL v3), with one import changed for Odoo 18 in `static/src/network_utils/longpolling.js` |
