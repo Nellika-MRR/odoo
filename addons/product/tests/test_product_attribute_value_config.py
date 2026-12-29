@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Part of Odoo. See LICENSE file for full copyright and licensing details.
 
-import time
+from unittest.mock import patch
 
 from odoo.exceptions import UserError, ValidationError
 from odoo.fields import Command
@@ -605,11 +605,24 @@ class TestProductAttributeValueConfig(TestProductAttributeValueCommon):
                 value = ptal.product_template_value_ids[2]
             combination += value
 
-        started_at = time.time()
-        self.assertEqual(product_template._get_first_possible_combination(), combination)
-        elapsed = time.time() - started_at
-        # It should be about instantaneous, 0.5 to avoid false positives
-        self.assertLess(elapsed, 0.5)
+        self._assert_combination_checked_once(combination, product_template._get_first_possible_combination)
+
+    def _assert_combination_checked_once(self, expected, find_combination, *args):
+        ProductTemplate = self.env.registry["product.template"]
+        check_combination = ProductTemplate._is_combination_possible
+
+        def check_once(*check_args, **check_kwargs):
+            self.assertEqual(is_combination_possible.call_count, 1)
+            return check_combination(*check_args, **check_kwargs)
+
+        with patch.object(
+            ProductTemplate,
+            "_is_combination_possible",
+            autospec=True,
+            side_effect=check_once,
+        ) as is_combination_possible:
+            self.assertEqual(find_combination(*args), expected)
+        self.assertEqual(is_combination_possible.call_count, 1)
 
     @mute_logger('odoo.models.unlink')
     def test_get_closest_possible_combinations(self):
@@ -686,12 +699,40 @@ class TestProductAttributeValueConfig(TestProductAttributeValueCommon):
         for ptal in product_template.attribute_line_ids:
             combination += ptal.product_template_value_ids[5]
 
-        started_at = time.time()
-        self.assertEqual(product_template._get_closest_possible_combination(combination), combination)
-        elapsed = time.time() - started_at
-        # It should take around 10ms, but to avoid false positives we check an
-        # higher value. Before the fix it would take hours.
-        self.assertLess(elapsed, 0.5)
+        self._assert_combination_checked_once(
+            combination,
+            product_template._get_closest_possible_combination,
+            combination,
+        )
+
+    def test_complete_inverse_exclusions(self):
+        """Every exclusion holds in both directions, whatever the order of the keys."""
+        exclusions = {
+            1: [6, 8],      # 50 kW excludes 84 kWh and Extension
+            2: [4],         # 100 kW excludes 28 kWh
+            3: [4, 5, 6],   # 150 kW excludes 28, 50.4 and 84 kWh
+            4: [],
+            5: [8],         # 50.4 kWh excludes Extension
+            6: [],
+            7: [],
+            8: [],
+        }
+        result = self.env['product.template']._complete_inverse_exclusions(exclusions)
+        self.assertEqual({key: sorted(value) for key, value in result.items()}, {
+            1: [6, 8],
+            2: [4],
+            3: [4, 5, 6],
+            4: [2, 3],
+            5: [3, 8],
+            6: [1, 3],
+            7: [],
+            8: [1, 5],
+        })
+        self.assertEqual(exclusions[5], [8], "The given exclusions must not be modified")
+
+        # exclusions defined from both sides
+        result = self.env['product.template']._complete_inverse_exclusions({1: [2], 2: [1, 3], 3: []})
+        self.assertEqual({key: sorted(value) for key, value in result.items()}, {1: [2], 2: [1, 3], 3: [2]})
 
     @mute_logger('odoo.models.unlink')
     def test_clear_caches(self):
