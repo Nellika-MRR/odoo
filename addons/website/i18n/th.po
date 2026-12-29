@@ -16211,13 +16211,13 @@ msgstr ""
 #. odoo-python
 #: code:addons/website/models/mixins.py:0
 msgid "You do not have the rights to publish/unpublish"
-msgstr "คุณไม่มีสิทธิ์เผยแพร่/ยกเลิกการเผยแพร่"
+msgstr "คุณไม่มีสิทธิเผยแพร่/ยกเลิกการเผยแพร่"
 
 #. module: website
 #. odoo-javascript
 #: code:addons/website/static/src/components/dialog/seo.xml:0
 msgid "You don't have permissions to edit this record."
-msgstr "คุณไม่มีสิทธิ์แก้ไขบันทึกนี้"
+msgstr "คุณไม่มีสิทธิแก้ไขบันทึกนี้"
 
 #. module: website
 #. odoo-javascript

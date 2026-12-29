@@ -913,7 +913,7 @@ msgstr ""
 msgid ""
 "The action leads to the creation of a journal entry, for which you don't "
 "have the access rights."
-msgstr "การดำเนินการนี้จะสร้างรายการสมุดรายวัน ซึ่งคุณไม่มีสิทธิ์ในการเข้าถึง"
+msgstr "การดำเนินการนี้จะสร้างรายการสมุดรายวัน ซึ่งคุณไม่มีสิทธิในการเข้าถึง"
 
 #. module: stock_account
 #. odoo-python
@@ -1299,9 +1299,7 @@ msgid ""
 "You cannot update the cost of a product in automated valuation as it leads "
 "to the creation of a journal entry, for which you don't have the access "
 "rights."
-msgstr ""
-"คุณไม่สามารถอัปเดตต้นทุนของสินค้าในการประเมินมูลค่าอัตโนมัติได้ เพราะจะนำไปสู่การสร้างรายการสมุ"
-"ดรายวัน ซึ่งคุณไม่มีสิทธิ์ในการเข้าถึง"
+msgstr "คุณไม่สามารถอัปเดตต้นทุนของสินค้าในการประเมินมูลค่าอัตโนมัติได้ เพราะจะนำไปสู่การสร้างรายการสมุดรายวัน ซึ่งคุณไม่มีสิทธิในการเข้าถึง"
 
 #. module: stock_account
 #. odoo-python

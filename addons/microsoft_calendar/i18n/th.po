@@ -76,10 +76,7 @@ msgid ""
 "invalid or has already expired [%s]. You should check your Client ID and "
 "secret on the Microsoft Azure portal or try to stop and restart your "
 "calendar synchronisation."
-msgstr ""
-"เกิดข้อผิดพลาดขณะสร้างโทเค็น โค้ดการให้สิทธิ์ของคุณอาจไม่ถูกต้องหรือหมดอายุแล้ว [%s] คุณควรตรวจ"
-"สอบไอดีลูกค้าและรหัสบนพอร์ทัล Microsoft Azure หรือพยายามหยุดและเริ่มต้นการซิงโครไนซ์ปฏิทินขอ"
-"งคุณใหม่"
+msgstr "เกิดข้อผิดพลาดขณะสร้างโทเค็น โค้ดการให้สิทธิของคุณอาจไม่ถูกต้องหรือหมดอายุแล้ว [%s] คุณควรตรวจสอบไอดีลูกค้าและรหัสบนพอร์ทัล Microsoft Azure หรือพยายามหยุดและเริ่มต้นการซิงโครไนซ์ปฏิทินของคุณใหม่"
 
 #. module: microsoft_calendar
 #: model:ir.model,name:microsoft_calendar.model_calendar_attendee

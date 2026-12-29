@@ -221,7 +221,7 @@ msgstr "เกิดข้อผิดพลาดขณะส่ง SMS บน 
 msgid ""
 "An unknown error occurred. Please contact Odoo support if this error "
 "persists."
-msgstr "เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ โปรดติดต่อฝ่ายสนับสนุน Odoo หากข้อผิดพลาดนี้ยังคงเกิดขึ้น"
+msgstr "เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ โปรดติดต่อฝ่ายสนับสนุน RapidOS หากข้อผิดพลาดนี้ยังคงเกิดขึ้น"
 
 #. module: sms
 #: model:ir.model.fields,field_description:sms.field_sms_template__model_id
@@ -1692,7 +1692,7 @@ msgstr "คุณไม่สามารถเข้าถึงข้อคว
 #. odoo-python
 #: code:addons/sms/tools/sms_api.py:0
 msgid "You don't have an eligible IAP account."
-msgstr "คุณไม่มีบัญชี IAP ที่มีสิทธิ์"
+msgstr "คุณไม่มีบัญชี IAP ที่มีสิทธิ"
 
 #. module: sms
 #. odoo-python

@@ -260,7 +260,7 @@ msgstr "สร้าง %s แล้ว"
 #. odoo-javascript
 #: code:addons/mail/static/src/core/web/activity_list_popover_item.js:0
 msgid "%s days overdue"
-msgstr "เกินกำหนด %s วัน"
+msgstr "เลยกำหนด %s วัน"
 
 #. module: mail
 #. odoo-javascript
@@ -6972,13 +6972,13 @@ msgstr "Odoo"
 #. odoo-javascript
 #: code:addons/mail/static/src/core/common/notification_permission_service.js:0
 msgid "Odoo will not send notifications on this device."
-msgstr "Odoo จะไม่ส่งการแจ้งเตือนบนอุปกรณ์นี้"
+msgstr "RapidOS จะไม่ส่งการแจ้งเตือนบนอุปกรณ์นี้"
 
 #. module: mail
 #. odoo-javascript
 #: code:addons/mail/static/src/core/common/notification_permission_service.js:0
 msgid "Odoo will send notifications on this device!"
-msgstr "Odoo จะส่งการแจ้งเตือนบนอุปกรณ์นี้!"
+msgstr "RapidOS จะส่งการแจ้งเตือนบนอุปกรณ์นี้!"
 
 #. module: mail
 #: model:ir.model.fields.selection,name:mail.selection__res_config_settings__tenor_content_filter__off
@@ -7737,7 +7737,7 @@ msgstr "พอร์ต"
 #. odoo-python
 #: code:addons/mail/models/res_users.py:0
 msgid "Portal Access Granted"
-msgstr "ได้รับสิทธิ์การเข้าถึงพอร์ทัลแล้ว"
+msgstr "ได้รับสิทธิการเข้าถึงพอร์ทัลแล้ว"
 
 #. module: mail
 #. odoo-python
@@ -9604,7 +9604,7 @@ msgstr ""
 #: code:addons/mail/models/ir_attachment.py:0
 msgid ""
 "The attachment %s does not exist or you do not have the rights to access it."
-msgstr "ไม่มีเอกสารแนบ %s หรือคุณไม่มีสิทธิ์ในการเข้าถึง"
+msgstr "ไม่มีเอกสารแนบ %s หรือคุณไม่มีสิทธิในการเข้าถึง"
 
 #. module: mail
 #. odoo-python
@@ -10119,7 +10119,7 @@ msgstr "กิจกรรมวันนี้"
 #. odoo-javascript
 #: code:addons/mail/static/src/core/common/message_model.js:0
 msgid "Today at %(time)s"
-msgstr ""
+msgstr "วันนี้ เวลา %(time)s"
 
 #. module: mail
 #. odoo-javascript
@@ -11119,7 +11119,7 @@ msgstr "เมื่อวาน"
 #. odoo-javascript
 #: code:addons/mail/static/src/core/common/message_model.js:0
 msgid "Yesterday at %(time)s"
-msgstr ""
+msgstr "เมื่อวาน เวลา %(time)s"
 
 #. module: mail
 #. odoo-javascript
@@ -11171,7 +11171,7 @@ msgstr "คุณไม่ได้ติดตาม \"%(thread_name)s\" อี
 #. odoo-python
 #: code:addons/mail/models/mail_scheduled_message.py:0
 msgid "You are not allowed to change the target record of a scheduled message."
-msgstr "คุณไม่มีสิทธิ์เปลี่ยนแปลงบันทึกเป้าหมายของข้อความที่กำหนดเวลาไว้"
+msgstr "คุณไม่มีสิทธิเปลี่ยนแปลงบันทึกเป้าหมายของข้อความที่กำหนดเวลาไว้"
 
 #. module: mail
 #. odoo-python
@@ -11282,7 +11282,7 @@ msgstr "คุณไม่มีสิทธิ์เข้าถึง"
 msgid ""
 "You do not have the access right to unblacklist emails. Please contact your "
 "administrator."
-msgstr "คุณไม่มีสิทธิ์เข้าถึงอีเมลที่ไม่อยู่ในบัญชีแบล็คลิสต์ โปรดติดต่อผู้ดูแลระบบของคุณ"
+msgstr "คุณไม่มีสิทธิเข้าถึงอีเมลที่ไม่อยู่ในบัญชีแบล็คลิสต์ โปรดติดต่อผู้ดูแลระบบของคุณ"
 
 #. module: mail
 #. odoo-python
@@ -11529,7 +11529,7 @@ msgstr "วัน"
 #. odoo-javascript
 #: code:addons/mail/static/src/core/web/activity.xml:0
 msgid "days overdue:"
-msgstr "วันที่ค้างชำระ:"
+msgstr "วันเลยกำหนด:"
 
 #. module: mail
 #. odoo-javascript

@@ -36,7 +36,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/pos_mercado_pago/models/pos_payment_method.py:0
 msgid "Do not have access to fetch token from Mercado Pago"
-msgstr "ไม่มีสิทธิ์เข้าถึงโทเค็นการดึงข้อมูลจาก Mercado Pago"
+msgstr "ไม่มีสิทธิเข้าถึงโทเค็นการดึงข้อมูลจาก Mercado Pago"
 
 #. module: pos_mercado_pago
 #: model:ir.model.fields,help:pos_mercado_pago.field_pos_payment_method__mp_id_point_smart

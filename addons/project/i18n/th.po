@@ -2133,7 +2133,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/project/models/digest_digest.py:0
 msgid "Do not have access, skip this data for user's digest email"
-msgstr "ไม่มีสิทธิ์เข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
+msgstr "ไม่มีสิทธิเข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
 
 #. module: project
 #. odoo-javascript
@@ -2431,9 +2431,7 @@ msgstr "ให้สิทธิ์การเข้าถึงพอร์ท
 msgid ""
 "Grant employees access to your project or tasks by adding them as followers. "
 "Employees automatically get access to the tasks they are assigned to."
-msgstr ""
-"ให้สิทธิ์พนักงานในการเข้าถึงโปรเจ็กต์หรืองานของคุณโดยเพิ่มพวกเขาเป็นผู้ติดตาม พนักงานจะสามารถเข้"
-"าถึงงานที่ได้รับมอบหมายได้โดยอัตโนมัติ"
+msgstr "ให้สิทธิพนักงานในการเข้าถึงโปรเจ็กต์หรืองานของคุณโดยเพิ่มพวกเขาเป็นผู้ติดตาม พนักงานจะสามารถเข้าถึงงานที่ได้รับมอบหมายได้โดยอัตโนมัติ"
 
 #. module: project
 #. odoo-python
@@ -2442,9 +2440,7 @@ msgid ""
 "Grant portal users access to your project by adding them as followers (the "
 "tasks of the project are not included). To grant access to tasks to a portal "
 "user, add them as followers for these tasks."
-msgstr ""
-"ให้สิทธิ์ผู้ใช้พอร์ทัลเข้าถึงโครงการของคุณโดยเพิ่มพวกเขาเป็นผู้ติดตาม (ไม่รวมงานของโครงการ) หากต้"
-"องการให้สิทธิ์การเข้าถึงงานแก่ผู้ใช้พอร์ทัล ให้เพิ่มพวกเขาเป็นผู้ติดตามสำหรับงานเหล่านี้"
+msgstr "ให้สิทธิผู้ใช้พอร์ทัลเข้าถึงโครงการของคุณโดยเพิ่มพวกเขาเป็นผู้ติดตาม (ไม่รวมงานของโครงการ) หากต้องการให้สิทธิการเข้าถึงงานแก่ผู้ใช้พอร์ทัล ให้เพิ่มพวกเขาเป็นผู้ติดตามสำหรับงานเหล่านี้"
 
 #. module: project
 #: model_terms:ir.ui.view,arch_db:project.project_task_burndown_chart_report_view_search
@@ -4964,7 +4960,7 @@ msgstr "ขั้นงานส่วนตัวของผู้ใช้ป
 #. odoo-python
 #: code:addons/project/controllers/portal.py:0
 msgid "The document does not exist or you do not have the rights to access it."
-msgstr "ไม่มีเอกสารนี้หรือคุณไม่มีสิทธิ์ในการเข้าถึงเอกสารนั้น"
+msgstr "ไม่มีเอกสารนี้หรือคุณไม่มีสิทธิในการเข้าถึงเอกสารนั้น"
 
 #. module: project
 #. odoo-python

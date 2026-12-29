@@ -3369,7 +3369,7 @@ msgstr "ใบเรียกเก็บเงิน"
 #. odoo-javascript
 #: code:addons/account/static/src/components/product_catalog/kanban_controller.js:0
 msgid "Back to Bill"
-msgstr "กลับไปที่ใบเรียกเก็บเงิน"
+msgstr "กลับไปที่บิลผู้ขาย"
 
 #. module: account
 #. odoo-javascript
@@ -3793,7 +3793,7 @@ msgstr "การอ้างอิงใบเรียกเก็บเงิ
 #: model_terms:ir.ui.view,arch_db:account.view_account_bill_filter
 #: model_terms:ir.ui.view,arch_db:account.view_account_move_line_payment_filter
 msgid "Bills"
-msgstr "ใบเรียกเก็บเงิน"
+msgstr "บิลผู้ขาย"
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.account_journal_dashboard_kanban_view
@@ -3819,7 +3819,7 @@ msgstr "ใบเรียกเก็บเงินที่ต้องตร
 #. odoo-python
 #: code:addons/account/models/account_journal_dashboard.py:0
 msgid "Bills to pay"
-msgstr "ใบเรียกเก็บเงินที่ต้องชำระ"
+msgstr "บิลผู้ขายที่ต้องชำระ"
 
 #. module: account
 #: model:account.account,name:account.1_to_receive_pay
@@ -4993,7 +4993,7 @@ msgstr "สร้างการชำระเงิน"
 #. odoo-javascript
 #: code:addons/account/static/src/components/bill_guide/bill_guide.xml:0
 msgid "Create a bill manually"
-msgstr "สร้างใบเรียกเก็บเงินด้วยตนเอง"
+msgstr "สร้างบิลผู้ขายด้วยตนเอง"
 
 #. module: account
 #: model_terms:ir.actions.act_window,help:account.action_move_out_refund_type
@@ -5117,7 +5117,7 @@ msgstr "สร้างใบแจ้งหนี้แรก"
 #. odoo-python
 #: code:addons/account/models/account_journal_dashboard.py:0
 msgid "Create invoice/bill"
-msgstr "สร้างใบแจ้งหนี้/ใบเรียกเก็บเงิน"
+msgstr "สร้างใบแจ้งหนี้/บิลผู้ขาย"
 
 #. module: account
 #: model_terms:ir.actions.act_window,help:account.action_move_out_invoice
@@ -6498,7 +6498,7 @@ msgstr "เงินปันผล"
 #. odoo-python
 #: code:addons/account/models/digest.py:0
 msgid "Do not have access, skip this data for user's digest email"
-msgstr "ไม่มีสิทธิ์เข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
+msgstr "ไม่มีสิทธิเข้าถึง ข้ามข้อมูลนี้สำหรับอีเมลไดเจสของผู้ใช้"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__module_account_extract
@@ -6567,7 +6567,7 @@ msgstr "ร่าง (%(currency_amount)s)"
 #. odoo-python
 #: code:addons/account/models/account_move.py:0
 msgid "Draft Bill"
-msgstr "ใบเรียกเก็บเงินฉบับร่าง"
+msgstr "บิลผู้ขายฉบับร่าง"
 
 #. module: account
 #. odoo-python
@@ -6626,7 +6626,7 @@ msgstr "ร่างใบเสร็จการขาย"
 #. odoo-python
 #: code:addons/account/models/account_move.py:0
 msgid "Draft Vendor Credit Note"
-msgstr "ร่างใบลดหนี้ของผู้จำหน่าย"
+msgstr "ร่างใบลดหนี้ของผู้ขาย"
 
 #. module: account
 #. odoo-javascript
@@ -6638,7 +6638,7 @@ msgstr "ลาก & วาง"
 #. odoo-python
 #: code:addons/account/models/account_journal_dashboard.py:0
 msgid "Drop and let the AI process your bills automatically."
-msgstr "วางและปล่อยให้ AI ประมวลผลใบเรียกเก็บเงินของคุณโดยอัตโนมัติ"
+msgstr "วางและปล่อยให้ AI ประมวลผลบิลผู้ขายของคุณโดยอัตโนมัติ"
 
 #. module: account
 #. odoo-python
@@ -6859,7 +6859,7 @@ msgstr "เทมเพลตอีเมล"
 #. odoo-javascript
 #: code:addons/account/static/src/components/bill_guide/bill_guide.xml:0
 msgid "Email bills"
-msgstr "อีเมลใบเรียกเก็บเงิน"
+msgstr "อีเมลบิลผู้ขาย"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_account_journal__alias_domain
@@ -7548,7 +7548,7 @@ msgstr "สําหรับเปอร์เซ็นต์ให้ป้อ
 #. odoo-python
 #: code:addons/account/models/account_move.py:0
 msgid "For this entry to be automatically posted, it required a bill date."
-msgstr "เพื่อให้รายการนี้ถูกลงรายการโดยอัตโนมัติ จำเป็นต้องมีวันที่เรียกเก็บเงิน"
+msgstr "เพื่อให้รายการนี้ถูกผ่านรายการโดยอัตโนมัติ จำเป็นต้องมีวันที่เรียกเก็บเงิน"
 
 #. module: account
 #: model:ir.model.constraint,message:account.constraint_account_move_line_check_non_accountable_fields_null
@@ -9109,14 +9109,14 @@ msgstr "ใบอกแจ้งหนี้ที่มีรายการส
 #: code:addons/account/models/chart_template.py:0
 #: model:account.reconcile.model,name:account.1_reconcile_partial_underpaid
 msgid "Invoices/Bills Partial Match if Underpaid"
-msgstr "จับคู่บางส่วนของ ใบแจ้งหนี้/ใบเรียกเก็บเงิน หากชำระต่ำกว่ายอด"
+msgstr "จับคู่บางส่วนของ ใบแจ้งหนี้/บิลผู้ขาย หากชำระต่ำกว่ายอด"
 
 #. module: account
 #. odoo-python
 #: code:addons/account/models/chart_template.py:0
 #: model:account.reconcile.model,name:account.1_reconcile_perfect_match
 msgid "Invoices/Bills Perfect Match"
-msgstr "การจับคู่ ใบแจ้งหนี้/ใบเรียกเก็บเงิน ที่สมบูรณ์แบบ"
+msgstr "การจับคู่ ใบแจ้งหนี้/บิลผู้ขาย ที่สมบูรณ์แบบ"
 
 #. module: account
 #: model:ir.ui.menu,name:account.account_invoicing_menu
@@ -11624,7 +11624,7 @@ msgstr "ชำระแล้ว"
 #. odoo-python
 #: code:addons/account/models/account_payment.py:0
 msgid "Paid Bills"
-msgstr "ใบเรียกเก็บเงินที่ชำระแล้ว"
+msgstr "บิลผู้ขายที่ชำระแล้ว"
 
 #. module: account
 #. odoo-python
@@ -13209,7 +13209,7 @@ msgstr "รายการสมุดรายวันย้อนกลับ
 #. odoo-python
 #: code:addons/account/wizard/account_move_reversal.py:0
 msgid "Reverse Moves"
-msgstr "การย้ายการย้อนกลับ"
+msgstr "กลับรายการบัญชี"
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.view_account_move_reversal
@@ -15486,8 +15486,7 @@ msgstr "ต้องระบุข้อมูลในช่อง 'ลูก�
 msgid ""
 "The field 'Vendor' is required, please complete it to validate the Vendor "
 "Bill."
-msgstr ""
-"ต้องระบุข้อมูลในช่อง 'ผู้จำหน่าย' โปรดกรอกข้อมูลให้ครบถ้วนเพื่อตรวจสอบใบเรียกเก็บเงินผู้จำหน่าย"
+msgstr "ต้องระบุข้อมูลในช่อง 'ผู้ขาย' โปรดกรอกข้อมูลให้ครบถ้วนเพื่อตรวจสอบบิลผู้ขาย"
 
 #. module: account
 #: model:ir.model.fields,help:account.field_res_partner__property_account_position_id
@@ -15521,7 +15520,7 @@ msgstr ""
 msgid ""
 "The following error prevented '%s' QR-code to be generated though it was "
 "detected as eligible: "
-msgstr "ข้อผิดพลาดต่อไปนี้ทำให้ไม่สามารถสร้าง '%s' รหัส QR-โค้ด แม้ว่าจะตรวจพบว่ามีสิทธิ์:"
+msgstr "ข้อผิดพลาดต่อไปนี้ทำให้ไม่สามารถสร้าง '%s' รหัส QR-โค้ด แม้ว่าจะตรวจพบว่ามีสิทธิ:"
 
 #. module: account
 #. odoo-python
@@ -17533,7 +17532,7 @@ msgstr "จำนวนใบเรียกเก็บเงินผู้จ
 #. odoo-python
 #: code:addons/account/models/account_move.py:0
 msgid "Vendor Bill Created"
-msgstr "สร้างใบเรียกเก็บเงินผู้จำหน่าย"
+msgstr "สร้างบิลผู้ขาย"
 
 #. module: account
 #. odoo-python
@@ -17548,7 +17547,7 @@ msgstr "สร้างใบเรียกเก็บเงินผู้จ
 #: model_terms:ir.ui.view,arch_db:account.res_config_settings_view_form
 #: model_terms:ir.ui.view,arch_db:account.res_partner_view_search
 msgid "Vendor Bills"
-msgstr "ใบเรียกเก็บเงินผู้จำหน่าย"
+msgstr "บิลผู้ขาย"
 
 #. module: account
 #: model:ir.model.fields,field_description:account.field_res_config_settings__account_discount_income_allocation_id
@@ -18545,25 +18544,25 @@ msgstr ""
 msgid ""
 "You do not have the right to perform this operation as you do not have "
 "access to the following companies: %s."
-msgstr "คุณไม่มีสิทธิ์ดำเนินการนี้เนื่องจากคุณไม่สามารถเข้าถึงบริษัทต่อไปนี้ได้:%s"
+msgstr "คุณไม่มีสิทธิดำเนินการนี้เนื่องจากคุณไม่สามารถเข้าถึงบริษัทต่อไปนี้ได้:%s"
 
 #. module: account
 #. odoo-python
 #: code:addons/account/models/res_partner_bank.py:0
 msgid "You do not have the right to trust or un-trust a bank account."
-msgstr "คุณไม่มีสิทธิ์ในการเลือกที่จะเชื่อถือหรือยกเลิกการเชื่อถือของบัญชีธนาคารได้"
+msgstr "คุณไม่มีสิทธิในการเลือกที่จะเชื่อถือหรือยกเลิกการเชื่อถือของบัญชีธนาคารได้"
 
 #. module: account
 #. odoo-python
 #: code:addons/account/models/res_partner_bank.py:0
 msgid "You do not have the rights to trust or un-trust accounts."
-msgstr "คุณไม่มีสิทธิ์เชื่อถือหรือยกเลิกการเชื่อถือบัญชีได้"
+msgstr "คุณไม่มีสิทธิเชื่อถือหรือยกเลิกการเชื่อถือบัญชีได้"
 
 #. module: account
 #. odoo-python
 #: code:addons/account/models/account_move.py:0
 msgid "You don't have the access rights to post an invoice."
-msgstr "คุณไม่มีสิทธิ์เข้าถึงในการผ่านรายการใบแจ้งหนี้"
+msgstr "คุณไม่มีสิทธิเข้าถึงในการผ่านรายการใบแจ้งหนี้"
 
 #. module: account
 #: model_terms:ir.ui.view,arch_db:account.view_move_form

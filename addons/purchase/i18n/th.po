@@ -1114,7 +1114,7 @@ msgstr "ยืนยันการสั่งซื้อได้ในขั
 #. odoo-javascript
 #: code:addons/purchase/static/src/js/tours/purchase.js:0
 msgid "Confirm your purchase."
-msgstr "ยืนยันคำสั่งซื้อของคุณ"
+msgstr "ยืนยันใบสั่งซื้อของคุณ"
 
 #. module: purchase
 #: model:ir.model.fields,field_description:purchase.field_purchase_order__date_approve
@@ -1691,7 +1691,7 @@ msgstr "อัปเดตครั้งล่าสุดเมื่อ"
 #. odoo-javascript
 #: code:addons/purchase/static/src/views/purchase_dashboard.xml:0
 msgid "Late"
-msgstr "ล่าช้า"
+msgstr "เลยกำหนด"
 
 #. module: purchase
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
@@ -1708,7 +1708,7 @@ msgstr "RFQ ล่าช้า"
 #. odoo-javascript
 #: code:addons/purchase/static/src/views/purchase_dashboard.xml:0
 msgid "Lead Time to Purchase"
-msgstr "ระยะเวลาในการซื้อ"
+msgstr "ระยะเวลานำส่งเฉลี่ย"
 
 #. module: purchase
 #. odoo-javascript
@@ -2421,7 +2421,7 @@ msgstr "การซื้อสินค้าที่ตรงกัน"
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_activity
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_tree
 msgid "Purchase Order"
-msgstr "คำสั่งซื้อ"
+msgstr "ใบสั่งซื้อ"
 
 #. module: purchase
 #: model_terms:ir.ui.view,arch_db:purchase.report_purchaseorder_document
@@ -2506,7 +2506,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_filter
 #: model_terms:ir.ui.view,arch_db:purchase.view_purchase_order_search
 msgid "Purchase Orders"
-msgstr "คำสั่งซื้อ"
+msgstr "ใบสั่งซื้อ"
 
 #. module: purchase
 #: model:ir.model,name:purchase.model_purchase_report
@@ -2569,7 +2569,7 @@ msgstr "ซื้อแล้ว"
 #. odoo-javascript
 #: code:addons/purchase/static/src/views/purchase_dashboard.xml:0
 msgid "Purchased Last 7 Days"
-msgstr "ซื้อแล้ว เมื่อ 7 วันที่ผ่านมา"
+msgstr "ยอดซื้อ 7 วันล่าสุด"
 
 #. module: purchase
 #: model_terms:ir.ui.view,arch_db:purchase.product_normal_form_view_inherit_purchase
@@ -2927,7 +2927,7 @@ msgstr "โทเคนความปลอดภัย"
 #. odoo-python
 #: code:addons/purchase/models/purchase_bill_line_match.py:0
 msgid "Select Vendor Bill lines to add to a Purchase Order"
-msgstr "เลือกรายการใบเรียกเก็บเงินผู้ขายเพื่อเพิ่มลงในใบสั่งซื้อ"
+msgstr "เลือกรายการบิลผู้ขายผู้ขายเพื่อเพิ่มลงในใบสั่งซื้อ"
 
 #. module: purchase
 #. odoo-javascript
@@ -3207,7 +3207,7 @@ msgstr "ใบเสร็จรับเงินของการสั่ง
 #. odoo-python
 #: code:addons/purchase/models/purchase_order.py:0
 msgid "The order receipt has been declined by %s."
-msgstr "การรับคำสั่งซื้อได้รับการปฏิเสธโดย %s"
+msgstr "การรับใบสั่งซื้อได้รับการปฏิเสธโดย %s"
 
 #. module: purchase
 #. odoo-python
@@ -3310,13 +3310,13 @@ msgstr ""
 #. odoo-python
 #: code:addons/purchase/models/account_invoice.py:0
 msgid "This vendor bill has been created from: "
-msgstr "ใบเรียกเก็บเงินของผู้ขายนี้ถูกสร้างขึ้นจาก:"
+msgstr "บิลผู้ขายของผู้ขายนี้ถูกสร้างขึ้นจาก:"
 
 #. module: purchase
 #. odoo-python
 #: code:addons/purchase/models/account_invoice.py:0
 msgid "This vendor bill has been modified from: "
-msgstr "ใบเรียกเก็บเงินของผู้ขายนี้ได้รับการแก้ไขจาก:"
+msgstr "บิลผู้ขายของผู้ขายนี้ได้รับการแก้ไขจาก:"
 
 #. module: purchase
 #: model_terms:ir.actions.act_window,help:purchase.act_res_partner_2_purchase_order
@@ -3351,7 +3351,7 @@ msgstr "ออกใบแจ้งหนี้ตามจำนวน"
 #. odoo-javascript
 #: code:addons/purchase/static/src/views/purchase_dashboard.xml:0
 msgid "To Send"
-msgstr "ส่ง"
+msgstr "รอส่ง"
 
 #. module: purchase
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_order_view_search
@@ -3446,7 +3446,7 @@ msgstr "ประเภทกิจกรรมข้อยกเว้นบน
 msgid ""
 "Unable to cancel purchase order(s): %s. You must first cancel their related "
 "vendor bills."
-msgstr "ไม่สามารถยกเลิกใบสั่งซื้อได้: %s คุณต้องยกเลิกใบเรียกเก็บเงินจากผู้ขายที่เกี่ยวข้องก่อน"
+msgstr "ไม่สามารถยกเลิกใบสั่งซื้อได้: %s คุณต้องยกเลิกบิลผู้ขายจากผู้ขายที่เกี่ยวข้องก่อน"
 
 #. module: purchase
 #: model_terms:ir.ui.view,arch_db:purchase.purchase_bill_line_match_tree
@@ -3632,7 +3632,7 @@ msgstr "ดูรายละเอียด"
 #. odoo-python
 #: code:addons/purchase/models/purchase_order.py:0
 msgid "View Order"
-msgstr "ดูคำสั่งซื้อ"
+msgstr "ดูใบสั่งซื้อ"
 
 #. module: purchase
 #. odoo-python
@@ -3649,7 +3649,7 @@ msgstr "ปริมาตร"
 #. odoo-javascript
 #: code:addons/purchase/static/src/views/purchase_dashboard.xml:0
 msgid "Waiting"
-msgstr "รอ"
+msgstr "รอตอบกลับ"
 
 #. module: purchase
 #: model:ir.model.fields.selection,name:purchase.selection__purchase_order__invoice_status__to_invoice
@@ -3747,7 +3747,7 @@ msgstr "คุณสามารถค้นหาผู้ขายตามช
 #. odoo-python
 #: code:addons/purchase/models/purchase_bill_line_match.py:0
 msgid "You can't select lines from multiple Vendor Bill to do the matching."
-msgstr "คุณไม่สามารถเลือกรายการจากใบเรียกเก็บเงินผู้ขายหลายรายการเพื่อทำการจับคู่ได้"
+msgstr "คุณไม่สามารถเลือกรายการจากบิลผู้ขายผู้ขายหลายรายการเพื่อทำการจับคู่ได้"
 
 #. module: purchase
 #. odoo-python

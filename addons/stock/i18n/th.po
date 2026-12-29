@@ -1659,7 +1659,7 @@ msgstr "มุมมองปฏิทิน"
 #. odoo-python
 #: code:addons/stock/models/stock_warehouse.py:0
 msgid "Can't find any customer or supplier location."
-msgstr "ไม่สามารถค้นหาตำแหน่งลูกค้าหรือผู้จำหน่ายใดๆ"
+msgstr "ไม่สามารถค้นหาตำแหน่งลูกค้าหรือผู้ขายใดๆ"
 
 #. module: stock
 #. odoo-python
@@ -2216,7 +2216,7 @@ msgstr "สร้างคำสั่งล่วงหน้า"
 #. odoo-python
 #: code:addons/stock/models/stock_picking.py:0
 msgid "Create Backorder?"
-msgstr "สร้างใบสั่งซื้อล่วงหน้า?"
+msgstr "สร้างรายการคงค้าง?"
 
 #. module: stock
 #: model_terms:ir.ui.view,arch_db:stock.view_picking_type_form
@@ -4479,7 +4479,7 @@ msgstr "ของผู้ให้บริการโดเมนไม่ถ
 #: code:addons/stock/models/product.py:0
 #: code:addons/stock/models/stock_lot.py:0
 msgid "Invalid domain right operand '%s'. It must be of type Integer/Float"
-msgstr "ตัวดำเนินการสิทธิ์โดเมน '%s' ไม่ถูกต้อง ต้องเป็นประเภท Integer/Float"
+msgstr "ตัวดำเนินการสิทธิโดเมน '%s' ไม่ถูกต้อง ต้องเป็นประเภท Integer/Float"
 
 #. module: stock
 #. odoo-python
@@ -8710,7 +8710,7 @@ msgstr "เอกสารอ้างอิง"
 #: model:ir.model.fields,field_description:stock.field_stock_scrap__location_id
 #: model_terms:ir.ui.view,arch_db:stock.view_move_search
 msgid "Source Location"
-msgstr "ที่ตั้งต้นทาง"
+msgstr "ตำแหน่งต้นทาง"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_stock_move__location_usage
@@ -9187,7 +9187,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_picking.py:0
 msgid "The backorder %s has been created."
-msgstr "สร้างการสั่งซื้อล่วงหน้า %s แล้ว"
+msgstr "สร้างรายการคงค้าง %s แล้ว"
 
 #. module: stock
 #: model:ir.model.constraint,message:stock.constraint_stock_location_barcode_company_uniq
@@ -9482,8 +9482,7 @@ msgstr "ไม่มีการปรับสินค้าคงคลัง
 msgid ""
 "There is nothing eligible to put in a pack. Either there are no quantities "
 "to put in a pack or all products are already in a pack."
-msgstr ""
-"ไม่มีสิทธิ์ใส่ในแพ็ค อาจไม่มีปริมาณที่ต้องใส่ในแพ็คหรือสินค้าทั้งหมดอยู่ในแพ็คแล้ว"
+msgstr "ไม่มีสิทธิใส่ในแพ็ค อาจไม่มีปริมาณที่ต้องใส่ในแพ็คหรือสินค้าทั้งหมดอยู่ในแพ็คแล้ว"
 
 #. module: stock
 #: model_terms:ir.actions.act_window,help:stock.stock_move_line_action
@@ -9964,7 +9963,7 @@ msgstr "การติดตามย้อนกลับ"
 #: model:ir.model,name:stock.model_stock_traceability_report
 #: model_terms:ir.ui.view,arch_db:stock.report_stock_body_print
 msgid "Traceability Report"
-msgstr "รายงานการติดตามาย้อนกลับ"
+msgstr "รายงานการสอบย้อนกลับ"
 
 #. module: stock
 #: model:ir.model.fields,field_description:stock.field_product_product__is_storable
@@ -10053,7 +10052,7 @@ msgstr "โอนย้ายไปยัง"
 #: model_terms:ir.ui.view,arch_db:stock.stock_picking_type_kanban
 #: model_terms:ir.ui.view,arch_db:stock.view_production_lot_form
 msgid "Transfers"
-msgstr "โอน"
+msgstr "ใบโอนย้าย"
 
 #. module: stock
 #. odoo-python
@@ -11182,7 +11181,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/stock/models/stock_scrap.py:0
 msgid "You cannot delete a scrap which is done."
-msgstr "คุณไม่สามารถลบเศษสินค้าที่ทำเสร็จแล้วได้"
+msgstr "คุณไม่สามารถลบของเสียที่ทำเสร็จแล้วได้"
 
 #. module: stock
 #. odoo-python
@@ -11252,8 +11251,7 @@ msgstr ""
 msgid ""
 "You cannot set a scrap location as the destination location for a "
 "manufacturing type operation."
-msgstr ""
-"คุณไม่สามารถตั้งค่าที่ตั้งของเศษสินค้าเป็นสถานที่ปลายทางสำหรับการดำเนินการชนิดการผลิตได้"
+msgstr "คุณไม่สามารถตั้งค่าที่ตั้งของเสียเป็นสถานที่ปลายทางสำหรับการดำเนินการชนิดการผลิตได้"
 
 #. module: stock
 #. odoo-python

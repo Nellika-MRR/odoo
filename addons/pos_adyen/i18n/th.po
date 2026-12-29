@@ -68,7 +68,7 @@ msgstr "ขอทิปจากลูกค้า"
 #. odoo-javascript
 #: code:addons/pos_adyen/static/src/app/payment_adyen.js:0
 msgid "Authentication failed. Please check your Adyen credentials."
-msgstr "การตรวจสอบสิทธิ์ล้มเหลว โปรดตรวจสอบข้อมูลรับรอง Adyen ของคุณ"
+msgstr "การตรวจสอบสิทธิล้มเหลว โปรดตรวจสอบข้อมูลรับรอง Adyen ของคุณ"
 
 #. module: pos_adyen
 #. odoo-javascript

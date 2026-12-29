@@ -2642,7 +2642,7 @@ msgstr "ของแข็ง"
 msgid ""
 "Someone with escalated rights previously modified this area, you are "
 "therefore not able to modify it yourself."
-msgstr "ผู้ที่มีสิทธิ์ในการยกระดับได้แก้ไขพื้นที่นี้ไปแล้ว คุณไม่สามารถแก้ไขได้ด้วยตนเอง"
+msgstr "ผู้ที่มีสิทธิในการยกระดับได้แก้ไขพื้นที่นี้ไปแล้ว คุณไม่สามารถแก้ไขได้ด้วยตนเอง"
 
 #. module: web_editor
 #: model_terms:ir.ui.view,arch_db:web_editor.snippet_options

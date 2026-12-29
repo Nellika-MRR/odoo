@@ -265,7 +265,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/hr_presence/models/hr_employee.py:0
 msgid "You don't have the right to do this. Please contact an Administrator."
-msgstr "คุณไม่มีสิทธิ์ทำเช่นนี้ โปรดติดต่อผู้ดูแลระบบ"
+msgstr "คุณไม่มีสิทธิทำเช่นนี้ โปรดติดต่อผู้ดูแลระบบ"
 
 #. module: hr_presence
 #: model:ir.model,name:hr_presence.model_ir_websocket

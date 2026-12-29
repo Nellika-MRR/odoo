@@ -168,7 +168,7 @@ msgstr "การกระจายการวิเคราะห์"
 #: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_form_view
 #: model_terms:ir.ui.view,arch_db:analytic.account_analytic_distribution_model_tree_view
 msgid "Analytic Distribution Model"
-msgstr "โมเดลการกระจายการวิเคราะห์"
+msgstr "โมเดลการปันส่วนต้นทุน"
 
 #. module: analytic
 #: model:ir.actions.act_window,name:analytic.action_analytic_distribution_model
@@ -843,7 +843,7 @@ msgstr "แผนรูท"
 #. odoo-javascript
 #: code:addons/analytic/static/src/components/analytic_distribution/analytic_distribution.xml:0
 msgid "Save as new analytic distribution model"
-msgstr "บันทึกเป็นรูปแบบการกระจายการวิเคราะห์ใหม่"
+msgstr "บันทึกเป็นรูปแบบการปันส่วนต้นทุนใหม่"
 
 #. module: analytic
 #: model:account.analytic.account,name:analytic.analytic_seagate_p2
