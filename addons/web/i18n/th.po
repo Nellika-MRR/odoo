@@ -918,7 +918,7 @@ msgstr "คุณแน่ใจหรือว่าต้องการทำ
 #. odoo-javascript
 #: code:addons/web/static/src/webclient/actions/server_action_confirmation_dialog.xml:0
 msgid "Are you sure you want to run"
-msgstr ""
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการเรียกใช้"
 
 #. module: web
 #. odoo-javascript
@@ -2315,7 +2315,7 @@ msgstr "โดเมน:"
 #. odoo-javascript
 #: code:addons/web/static/src/webclient/actions/server_action_confirmation_dialog.xml:0
 msgid "Don't ask me again for this action"
-msgstr ""
+msgstr "ไม่ต้องถามอีกสำหรับการดำเนินการนี้"
 
 #. module: web
 #. odoo-javascript
@@ -5883,7 +5883,7 @@ msgstr "ตัวแบ่ง"
 #. odoo-javascript
 #: code:addons/web/static/src/webclient/actions/server_action_confirmation_dialog.xml:0
 msgid "Server action execution"
-msgstr ""
+msgstr "เรียกใช้การดำเนินการ"
 
 #. module: web
 #. odoo-javascript
