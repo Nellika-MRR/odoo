@@ -741,7 +741,8 @@ class HrExpenseSheet(models.Model):
             raise UserError(_("You cannot cancel an expense sheet linked to a posted journal entry"))
 
         if draft_moves_sudo:
-            draft_moves_sudo.unlink()  # Else we have lingering moves
+            draft_moves_sudo.origin_payment_id.unlink()  # Also deletes their draft entry, else we have lingering payments
+            draft_moves_sudo.exists().unlink()  # Else we have lingering moves
 
         self.approval_state = 'cancel'
         subtype_id = self.env['ir.model.data']._xmlid_to_res_id('mail.mt_comment')
@@ -768,8 +769,6 @@ class HrExpenseSheet(models.Model):
         for sheet in own_account_sheets:
             sheet.accounting_date = sheet.accounting_date or sheet._calculate_default_accounting_date()
         moves_sudo = self.env['account.move'].sudo().create([sheet._prepare_bills_vals() for sheet in own_account_sheets])
-        for move_sudo in moves_sudo:
-            move_sudo._message_set_main_attachment_id(move_sudo.attachment_ids, force=True, filter_xml=False)
         if company_account_sheets:
             move_vals_list, payment_vals_list = zip(*[
                 expense._prepare_payments_vals()
@@ -791,6 +790,9 @@ class HrExpenseSheet(models.Model):
 
             moves_sudo |= payment_moves_sudo
 
+        for move_sudo in moves_sudo:
+            move_sudo._message_set_main_attachment_id(move_sudo.attachment_ids, force=True, filter_xml=False)
+
         # returning the move with the super user flag set back as it was at the origin of the call
         return moves_sudo.sudo(self.env.su)
 
@@ -804,7 +806,8 @@ class HrExpenseSheet(models.Model):
                 default_values_list=[{'invoice_date': fields.Date.context_today(move), 'ref': False} for move in non_draft_moves_sudo],
                 cancel=True
             )
-            draft_moves_sudo.unlink()
+            draft_moves_sudo.origin_payment_id.unlink()  # Also deletes their draft entry, else we have lingering payments
+            draft_moves_sudo.exists().unlink()
 
     def _calculate_default_accounting_date(self):
         """

@@ -5,8 +5,8 @@ This is Odoo 18.0 Community Edition (https://github.com/odoo/odoo, branch
 built from. Odoo is copyright Odoo S.A. and licensed under the LGPL v3; see
 `LICENSE` and `COPYRIGHT`. The changes are under the same licence.
 
-Based on odoo/odoo commit `5c4488a4e44e20d17d1ee76d1b42066ac12c8a24`
-(11 November 2026). The git history shows every change in full.
+Based on odoo/odoo commit `bc6b1bb6d6660f574d7cebd33338b066debaf97d`
+(29 December 2026). The git history shows every change in full.
 
 | Date | Changed | What |
 |---|---|---|

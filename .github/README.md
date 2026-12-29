@@ -4,7 +4,7 @@ This is the Odoo source code that [RapidOS](https://rapidos.sh) by Nellika is
 built on: Odoo 18.0 Community Edition with a small number of changes.
 
 - **Based on:** [odoo/odoo](https://github.com/odoo/odoo), branch `18.0`,
-  commit `5c4488a4` of 11 November 2026
+  commit `bc6b1bb6` of 29 December 2026
 - **What we changed:** see [NELLIKA_CHANGES.md](../NELLIKA_CHANGES.md)
 - **Which RapidOS version uses which source:** see the tags. For example,
   `rapidos-18.1.298` is the source in RapidOS 18.1.298.

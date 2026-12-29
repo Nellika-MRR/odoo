@@ -329,7 +329,7 @@ class Task(models.Model):
 
     @property
     def SELF_WRITABLE_FIELDS(self):
-        return PROJECT_TASK_WRITABLE_FIELDS
+        return set(PROJECT_TASK_WRITABLE_FIELDS)
 
     @api.depends('parent_id.project_id')
     def _compute_project_id(self):
@@ -622,13 +622,16 @@ class Task(models.Model):
 
     def _compute_access_warning(self):
         super(Task, self)._compute_access_warning()
-        for task in self.filtered(lambda x: x.project_id.privacy_visibility != 'portal'):
-            visibility_field = self.env['ir.model.fields'].search([('model', '=', 'project.project'), ('name', '=', 'privacy_visibility')], limit=1)
-            visibility_public = self.env['ir.model.fields.selection'].search([('field_id', '=', visibility_field.id), ('value', '=', 'portal')])
-            task.access_warning = _(
-                "The task cannot be shared with the recipient(s) because the privacy of the project is too restricted. Set the privacy of the project to '%(visibility)s' in order to make it accessible by the recipient(s).",
-                visibility=visibility_public.name,
-            )
+        restricted_tasks = self.filtered(lambda x: x.project_id.privacy_visibility != 'portal')
+        if not restricted_tasks:
+            return
+        # Labels come from the field definition, so the check needs no access to field metadata.
+        visibility_labels = dict(
+            self.env['project.project']._fields['privacy_visibility']._description_selection(self.env))
+        restricted_tasks.access_warning = _(
+            "The task cannot be shared with the recipient(s) because the privacy of the project is too restricted. Set the privacy of the project to '%(visibility)s' in order to make it accessible by the recipient(s).",
+            visibility=visibility_labels['portal'],
+        )
 
     @api.depends('child_ids.allocated_hours')
     def _compute_subtask_allocated_hours(self):
@@ -715,9 +718,10 @@ class Task(models.Model):
         for task in self:
             task.current_user_same_company_partner = task.partner_id and commercial_partner_id == task.partner_id.commercial_partner_id
 
+    @api.depends_context('uid')
     def _compute_display_follow_button(self):
         if not self.env.user.share:
-            self.display_follow_button = False
+            self.display_follow_button = self.env.user.has_group('project.group_project_user')
             return
         project_collaborator_read_group = self.env['project.collaborator']._read_group(
             [('project_id', 'in', self.project_id.ids), ('partner_id', '=', self.env.user.partner_id.id)],

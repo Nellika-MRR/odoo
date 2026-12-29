@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-30 17:39+0000\n"
+"POT-Creation-Date: 2026-12-25 17:36+0000\n"
 "PO-Revision-Date: 2026-10-28 06:33+0000\n"
 "Last-Translator: Weblate <noreply-mt-weblate@weblate.org>\n"
 "Language-Team: Hindi <https://translate.odoo.com/projects/odoo-18/mail/hi/>\n"
@@ -1316,6 +1316,9 @@ msgid "Apply"
 msgstr "अप्लाई करें"
 
 #. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/chat_window.xml:0
+#: code:addons/mail/static/src/core/public_web/discuss.xml:0
 #: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_form
 #: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_kanban
 #: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_search
@@ -2949,6 +2952,7 @@ msgid "Default User"
 msgstr "डिफ़ॉल्ट उपयोगकर्ता"
 
 #. module: mail
+#: model:ir.model,name:mail.model_ir_default
 #: model:ir.model.fields,field_description:mail.field_mail_alias__alias_defaults
 #: model:ir.model.fields,field_description:mail.field_mail_alias_mixin__alias_defaults
 #: model:ir.model.fields,field_description:mail.field_mail_alias_mixin_optional__alias_defaults
@@ -7107,8 +7111,9 @@ msgstr "सिर्फ़ एडमिनिस्ट्रेटर्स क�
 #. module: mail
 #. odoo-python
 #: code:addons/mail/models/mail_message.py:0
-msgid "Only administrators can modify 'model' and 'res_id' fields."
-msgstr "सिर्फ़ एडमिनिस्ट्रेटर ही 'model' और 'res_id' फील्ड्स को बदल सकते हैं।"
+msgid ""
+"Only administrators can modify 'model', 'res_id' and 'message_type' fields."
+msgstr ""
 
 #. module: mail
 #. odoo-python
@@ -9682,6 +9687,12 @@ msgid "The avatar has been updated!"
 msgstr "अवतार को अपडेट कर दिया गया है!"
 
 #. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel_member.py:0
+msgid "The call invitation must belong to the member's channel."
+msgstr ""
+
+#. module: mail
 #: model:ir.model.constraint,message:mail.constraint_discuss_channel_uuid_unique
 msgid "The channel UUID must be unique"
 msgstr "चैनल UUID यूनिक होना चाहिए"
@@ -10288,6 +10299,12 @@ msgstr "ट्रांसलेशन बॉडी"
 #: code:addons/mail/static/src/core/common/message.xml:0
 msgid "Translation Failure"
 msgstr "अनुवाद नहीं किया जा सका"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/controllers/google_translate.py:0
+msgid "Translation service unavailable"
+msgstr ""
 
 #. module: mail
 #: model:ir.model.fields,field_description:mail.field_mail_activity_plan_template__delay_from
@@ -11259,6 +11276,12 @@ msgstr "आपको यह शेड्यूल किया गया मै�
 
 #. module: mail
 #. odoo-python
+#: code:addons/mail/models/ir_default.py:0
+msgid "You are not allowed to set default values on this model."
+msgstr ""
+
+#. module: mail
+#. odoo-python
 #: code:addons/mail/controllers/attachment.py:0
 msgid "You are not allowed to upload an attachment here."
 msgstr "आपको यहां अटैचमेंट अपलोड करने की अनुमति नहीं है।"
@@ -12122,6 +12145,9 @@ msgstr "“%(channel_name)s” में “%(member_name)s”"
 #: code:addons/mail/static/src/core/web/activity.js:0
 msgid "“%s”"
 msgstr ""
+
+#~ msgid "Only administrators can modify 'model' and 'res_id' fields."
+#~ msgstr "सिर्फ़ एडमिनिस्ट्रेटर ही 'model' और 'res_id' फील्ड्स को बदल सकते हैं।"
 
 #~ msgid ""
 #~ "Shortened language code used as the target for the translation request."
