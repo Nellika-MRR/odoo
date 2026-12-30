@@ -327,7 +327,11 @@ class Module(models.Model):
         ('Other OSI approved licence', 'Other OSI Approved License'),
         ('OEEL-1', 'Odoo Enterprise Edition License v1.0'),
         ('OPL-1', 'Odoo Proprietary License v1.0'),
-        ('NCL-1.0', 'Nellika Commercial License v1.0'),
+        # Every version, NCL-1.0 to NCL-9.9: an upgrade refuses a value that is
+        # not in this list, while a new database takes it unchecked
+        # (odoo/modules/db.py), so a new version would only fail on upgrade.
+        *[(f'NCL-{major}.{minor}', f'Nellika Commercial License v{major}.{minor}')
+          for major in range(1, 10) for minor in range(10)],
         ('Other proprietary', 'Other Proprietary')
     ], string='License', default='LGPL-3', readonly=True)
     menus_by_module = fields.Text(string='Menus', compute='_get_views', store=True)
